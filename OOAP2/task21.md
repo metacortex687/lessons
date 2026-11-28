@@ -1,15 +1,21 @@
 **Наследование реализации.**
 
+У меня есть класс масссива, на оснвое которого хочу сделать стек. Например, хорошо реализовано изменение вместимости массива.
+
 ```python
 class Array:
 	...
 	
 class Stack(Array):
+    def __init__(self):
+        super().__init__()
+        self.__count = 0
+
 	def push(self, item):
-		if self.size() >= self.capacity():
+		if self.self._count >= self.capacity():
 			self.recize(self.capacity()*2)
 			self[self.size()] = item
-			
+            self._count += 1			
 		
 	
 ```
