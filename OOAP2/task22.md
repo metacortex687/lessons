@@ -36,7 +36,7 @@ class Mage(CharacterBase):
 	def max_mana() -> float:
 		return 2.0 * self._race.base_mana()
 		
-class Palldin(CharacterBase):
+class Palladin(CharacterBase):
 	def max_mana() -> float:
 		return 1.20 * self._race.base_mana()
 
@@ -80,7 +80,7 @@ class Mage(CharacterClassBase):
 	def mana_class_multiplier() -> float:
 		return 2.0
 		
-class Palldin(CharacterClassBase):
+class Palladin(CharacterClassBase):
 	def mana_class_multiplier() -> float:
 		return 1.20
 
