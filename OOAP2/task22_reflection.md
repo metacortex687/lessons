@@ -1,4 +1,6 @@
-Для наследования двух иерархий пришел к варианту похожему как в решении
+Для наследования двух иерархий пришел к варианту похожему как в решении.
+
+У меня:
 
 ```python
 class Character:
@@ -10,7 +12,7 @@ class Character:
         return self._race.base_mana()*self._charaster_class.mana_multiplier()
 ```
 
-В решении урока
+В решении урока:
 ```python
 class Hero():
     def __init__(self, race, game_class):
